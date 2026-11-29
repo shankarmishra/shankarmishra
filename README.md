@@ -8,9 +8,9 @@
 
 ### What I build
 
-Python backends that get AI working for real users. At Vizilare I built the grading engine behind [BrahmAI](https://brahmai.ai/login) on my own: an OpenCV pipeline cleans up scanned answer sheets for AWS Textract, a vision LLM marks each answer with partial credit, and a teacher reviews the result before it goes out.
+Python backends (FastAPI, Django, Flask) that get LLM, RAG and AI-agent features working for real users. At Vizilare I built the grading engine behind [BrahmAI](https://brahmai.ai/login) on my own: an OpenCV pipeline cleans up scanned answer sheets for AWS Textract, a vision LLM marks each answer with partial credit, and a teacher reviews the result before it goes out.
 
-I also take products for paying clients from first commit to a live server. The biggest is [menusqr.in](https://menusqr.in), a QR menu and ordering system for restaurants with payments, GST billing and live orders, running in Docker on Oracle Cloud.
+I also build products end to end, from first commit to a live server. The biggest is [menusqr.in](https://menusqr.in), a QR menu and ordering system for restaurants with payments, GST billing and live orders, running in Docker on Oracle Cloud.
 
 <div align="center">
 
