@@ -59,4 +59,4 @@ BrahmAI is private and in production. [menusqr.in](https://menusqr.in) is live.
 
 Open to Python Developer, AI Engineer and Backend roles. Mumbai first, open to Noida, other cities and remote.
 
-[xshankarmishra@gmail.com](mailto:xshankarmishra@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shankar-mishra-583aba298/)
+**Portfolio: [shankarmishra.vercel.app](https://shankarmishra.vercel.app)** · [xshankarmishra@gmail.com](mailto:xshankarmishra@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shankar-mishra-583aba298/)
